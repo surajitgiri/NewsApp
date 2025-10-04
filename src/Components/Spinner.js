@@ -1,5 +1,5 @@
 import React, { Component } from 'react'
-import Loading from './Loading.gif'
+import Loading from './Loading2.gif'
 
 const Spinner = () => {
   
